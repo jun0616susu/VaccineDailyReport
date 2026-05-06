@@ -28,7 +28,7 @@ PPT 링크: https://docs.google.com/presentation/d/1n3qlZx-QcmbCtOfVL4Ss_9rwqnxX
 - TextRank + KR-WordRank 앙상블 키워드 추출, D3 워드클라우드 시각화
 
 ### 기타
-- 인용 검증: 문장 임베딩 코사인 유사도로 원문 출처 자동 매칭
+- 인용 검증 : 문장 임베딩 코사인 유사도로 원문 출처 자동 매칭
 - 독자 인구통계 및 언론사 보도량 분석 대시보드 (Recharts)
 - Web Speech API 기반 TTS (음성 선택, 속도 조절)
 - 반응형 디자인 (데스크탑 / 모바일)
